@@ -7,3 +7,5 @@ def uppercase(str):
             character = chr(code - (ord('a') - ord('A')))
         result += character
     print(result)
+
+print(uppercase('Hello World!'))  # Output: HELLO WORLD!
