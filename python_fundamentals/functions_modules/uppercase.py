@@ -6,4 +6,4 @@ def uppercase(str):
         if ord('a') <= code <= ord('z'):
             character = chr(code - (ord('a') - ord('A')))
         result += character
-        print("{}".format(result))
+    print("{}".format(result))
